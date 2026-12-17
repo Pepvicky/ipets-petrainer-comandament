@@ -1,0 +1,11 @@
+# Arduino / PlatformIO
+build/
+.pio/
+*.bin
+*.elf
+*.map
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
